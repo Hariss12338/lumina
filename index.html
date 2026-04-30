@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina | Own Mumbai</title>
+    <meta name="description" content="Premium luxury real estate platform for properties in Navi Mumbai and Central Mumbai. Discover your dream home with cinematic tours, intelligent search, and verified insights.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">LUMINA</div>
+            <div class="nav-links">
+                <a href="#discover">Discover</a>
+                <a href="#map">Map Explorer</a>
+                <a href="#showcase">Properties</a>
+                <a href="#reviews">Reviews</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn-outline"><i class="ri-heart-line"></i> Saved</button>
+                <button class="btn-primary" onclick="window.location.href='mailto:HK91527388@gmail.com'">Book a Tour</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-bg">
+            <div class="yt-container" id="hero-vid">
+                <iframe src="https://www.youtube.com/embed/0ckImiKkVLg?autoplay=1&mute=1&controls=0&showinfo=0&loop=1&playlist=0ckImiKkVLg&modestbranding=1&playsinline=1&disablekb=1" frameborder="0" allow="autoplay; fullscreen"></iframe>
+            </div>
+            <div class="overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">Own More Than a Home.<br><span>Own Mumbai.</span></h1>
+            
+            <div class="nlp-search-container">
+                <div class="nlp-search-box">
+                    <i class="ri-sparkling-line ai-icon"></i>
+                    <input type="text" id="nlpSearch" placeholder="Try '2 BHK near Navi Mumbai under 1.5 Cr with good sunlight...'" autocomplete="off">
+                    <button class="search-btn"><i class="ri-search-line"></i></button>
+                </div>
+                <div class="search-tags">
+                    <span class="tag">Navi Mumbai</span>
+                    <span class="tag">Central Mumbai</span>
+                    <span class="tag">Sea View</span>
+                    <span class="tag">Under 2 Cr</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <p>Scroll to Explore</p>
+        </div>
+    </header>
+
+    <!-- Map & Commute Explorer -->
+    <section class="map-section" id="map">
+        <div class="section-header center">
+            <h2>Intelligent Map Explorer</h2>
+            <p>Discover properties by location, commute time, and neighborhood scores.</p>
+        </div>
+
+        <div class="map-container">
+            <!-- Simulated Map Interface -->
+            <div class="map-ui">
+                <div class="map-sidebar">
+                    <div class="commute-filter">
+                        <h4><i class="ri-car-line"></i> Commute Filter</h4>
+                        <input type="text" placeholder="Workplace Location (e.g. BKC)">
+                        <input type="range" min="10" max="90" value="30" class="slider" id="commuteSlider">
+                        <p class="slider-val">Max Commute: <span id="commuteVal">30</span> mins</p>
+                    </div>
+                    
+                    <div class="map-results">
+                        <p class="results-count">Found 24 properties</p>
+                        <div class="mini-card">
+                            <img src="images/navi_mumbai.png" alt="Prop">
+                            <div class="mini-card-info">
+                                <h5>Aurum Villas, Ulwe</h5>
+                                <p>₹ 1.2 Cr • 25m to BKC</p>
+                            </div>
+                        </div>
+                        <div class="mini-card">
+                            <img src="images/central_mumbai.png" alt="Prop">
+                            <div class="mini-card-info">
+                                <h5>Lodha Altamount</h5>
+                                <p>₹ 4.5 Cr • 15m to BKC</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="map-visual">
+                    <div class="abstract-grid"></div>
+                    <div class="radar-sweep"></div>
+                    <div class="map-pin" style="top: 40%; left: 30%;" data-tooltip="Lodha Altamount - ₹4.5 Cr" data-prop-id="1">
+                        <img src="https://i.ibb.co/HLPfKpS1/Lodha-Altamount-An-epitome-of-luxury.webp" alt="Lodha Altamount">
+                    </div>
+                    <div class="map-pin" style="top: 60%; left: 70%;" data-tooltip="Aurum Villas - ₹1.2 Cr" data-prop-id="2">
+                        <img src="https://i.ibb.co/rGj27CMV/711874989.webp" alt="Aurum Villas">
+                    </div>
+                    <div class="map-pin" style="top: 50%; left: 55%;" data-tooltip="Godrej Sky - ₹3.1 Cr" data-prop-id="3">
+                        <img src="https://i.ibb.co/KnZcb77/photo-78560.webp" alt="Godrej Sky">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Showcase -->
+    <section class="showcase-section" id="showcase">
+        <div class="section-header">
+            <h2>Curated Residences</h2>
+            <div class="filters">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Navi Mumbai</button>
+                <button class="filter-btn">Central Mumbai</button>
+                <button class="filter-btn">Sea View</button>
+            </div>
+        </div>
+
+        <div class="property-grid" id="propertyGrid">
+            <!-- Properties rendered via JS -->
+        </div>
+    </section>
+
+    <!-- Resident Reviews -->
+    <section class="reviews-section" id="reviews">
+        <div class="section-header center">
+            <h2>Trusted by Residents</h2>
+            <p>Hear from those who found their dream homes with Lumina.</p>
+        </div>
+        
+        <div class="reviews-slider">
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="https://i.pravatar.cc/100?img=33" alt="User">
+                    <div>
+                        <h4>Aarav Mehta</h4>
+                        <span class="verified-badge"><i class="ri-shield-check-fill"></i> Verified Resident</span>
+                    </div>
+                </div>
+                <p class="review-text">"The natural language search found exactly what we needed in Navi Mumbai. The neighborhood score gave us the confidence to buy."</p>
+                <div class="review-rating">
+                    <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                </div>
+            </div>
+            
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="https://i.pravatar.cc/100?img=44" alt="User">
+                    <div>
+                        <h4>Priya Sharma</h4>
+                        <span class="verified-badge"><i class="ri-shield-check-fill"></i> Verified Resident</span>
+                    </div>
+                </div>
+                <p class="review-text">"The drone views and vastu analysis on the site matched reality perfectly. The most premium real estate experience."</p>
+                <div class="review-rating">
+                    <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>Ready to Elevate Your Lifestyle?</h2>
+            <p>Schedule an instant tour or speak with our luxury property advisors today.</p>
+            <form class="contact-form" action="mailto:HK91527388@gmail.com" method="post" enctype="text/plain">
+                <div class="form-row">
+                    <input type="text" name="Name" placeholder="Full Name" required>
+                    <input type="email" name="Email" placeholder="Email Address" required>
+                </div>
+                <input type="date" name="TourDate" class="date-picker" title="Schedule Tour" required>
+                <button type="submit" class="btn-primary w-full">Book Your Dream Home</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>LUMINA</h3>
+                <p>The premier luxury real estate platform for Mumbai.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <a href="#discover">Navi Mumbai</a>
+                <a href="#discover">Central Mumbai</a>
+                <a href="#map">Map Explorer</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p><i class="ri-mail-line"></i> HK91527388@gmail.com</p>
+                <p><i class="ri-whatsapp-line"></i> +91 8879390285</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lumina Real Estate. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/8879390285" target="_blank" class="floating-whatsapp" aria-label="Chat on WhatsApp">
+        <i class="ri-whatsapp-line"></i>
+    </a>
+
+    <!-- Property Detail Modal (Hidden by default) -->
+    <div class="modal-overlay" id="propertyModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal"><i class="ri-close-line"></i></button>
+            <div class="modal-body" id="modalBody">
+                <!-- Injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <!-- GSAP for smooth scroll animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
